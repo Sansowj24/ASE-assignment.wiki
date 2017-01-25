@@ -1,10 +1,15 @@
-### ASE ASSIGNMENT1
+**### ASE ASSIGNMENT1**                                                                   
+SOWJANYA POLEPALLY
+CLASS ID: 73
 
-CLASS DIAGRAM
+1. UML ## CLASS DIAGRAM FOR _## CHAT APPLICATION_
+
+ USER CAN SEND/RECEIVE MESSAGES FROM A SINGLE USER IN THE FORM OF TEXT, IMAGES, VIDEOS AND LOCATION. HE CAN ALSO CREATE GROUPS AND ADD FRIENDS TO THE GROUP AND SEND/RECEIVE MESSAGES.
 
 ![class diagram](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/class.PNG)
 
-ITERATORS
+2. CREATING A ## BOARD IN ## ZENHUB WITH 3 ITERATIONS AND 6 ISSUES
+  # ITERATIONS
 ![MILESTONES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/milestones.PNG)
 
 OPEN ISSUES
