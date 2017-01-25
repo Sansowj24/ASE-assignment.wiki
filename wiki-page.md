@@ -9,7 +9,9 @@ CLASS ID: 73
 ![class diagram](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/class.PNG)
 
 ## 2. CREATING A BOARD IN ZENHUB WITH 3 ITERATIONS AND 6 ISSUES
-  ### ITERATIONS
+ * ITERATION1
+*  ITERATION2
+*  ITERATION3
 ![MILESTONES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/milestones.PNG)
 
 OPEN ISSUES
