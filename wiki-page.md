@@ -17,6 +17,7 @@ BURNDOWN CHART FOR ITERATOR1
 ![GRAPH1](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra1.PNG)
 
 BURNDOWN CHART FOR ITERATOR2
-
+![GRAPH2](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra2.PNG)
 
 BURNDOWN CHART FOR ITERATOR3
+
