@@ -1,5 +1,6 @@
 Welcome to the ASE-assignment1 wiki!
 
-sample
+CLASS DIAGRAM
 
-![sample](ASE-assignment/documentation/closedissue.PNG)
+![class diagram](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/class.PNG)
+
