@@ -15,7 +15,7 @@ CLASS ID: 73
 
 ![MILESTONES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/milestones.PNG)
 
-OPEN ISSUES: THESE ISSUES ARE NOT YET RESOLVED OR CLOSED
+## OPEN ISSUES: THESE ISSUES ARE NOT YET RESOLVED OR CLOSED
 
 * SOFTWARE ISSUE
 * HARDWARE ISSUE
@@ -24,17 +24,22 @@ OPEN ISSUES: THESE ISSUES ARE NOT YET RESOLVED OR CLOSED
 
 ![OPEN ISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/openissue.PNG)
 
-CLOSED ISSUES: THESE ISSUES ARE RESOLVED.
+## CLOSED ISSUES: THESE ISSUES ARE RESOLVED.
 
-* 
+* ORGANIZATION ISSUE
+* STORAGE ISSUE
+* DISPLAY ISSUE
+
 ![CLOSEDISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/closedissue.PNG)
 
-BURNDOWN CHART FOR ITERATOR1
+## BURNDOWN CHART FOR ITERATOR1
+
 ![GRAPH1](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra1.PNG)
 
-BURNDOWN CHART FOR ITERATOR2
+## BURNDOWN CHART FOR ITERATOR2
+
 ![GRAPH2](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra2.PNG)
 
-BURNDOWN CHART FOR ITERATOR3
+## BURNDOWN CHART FOR ITERATOR3
 
 ![GRAPH3](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra3.PNG)
