@@ -7,4 +7,6 @@ CLASS DIAGRAM
 ITERATORS
 ![MILESTONES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/milestones.PNG)
 
+OPEN ISSUES
+![OPEN ISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/openissue.PNG)
 
