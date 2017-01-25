@@ -32,14 +32,14 @@ CLASS ID: 73
 
 ![CLOSEDISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/closedissue.PNG)
 
-## BURNDOWN CHART FOR ITERATOR1
+## BURNDOWN CHART FOR ITERATOR1(2 OPEN ISSUES)
 
 ![GRAPH1](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra1.PNG)
 
-## BURNDOWN CHART FOR ITERATOR2
+## BURNDOWN CHART FOR ITERATOR2(2 CLOSED ISSUES)
 
 ![GRAPH2](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra2.PNG)
 
-## BURNDOWN CHART FOR ITERATOR3
+## BURNDOWN CHART FOR ITERATOR3(2 OPEN ISSUES AND 1 CLOSED ISSUE)
 
 ![GRAPH3](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra3.PNG)
