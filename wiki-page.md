@@ -15,11 +15,18 @@ CLASS ID: 73
 
 ![MILESTONES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/milestones.PNG)
 
-OPEN ISSUES
+OPEN ISSUES: THESE ISSUES ARE NOT YET RESOLVED OR CLOSED
+
+* SOFTWARE ISSUE
+* HARDWARE ISSUE
+* AUTHORIZATION ISSUE
+* INTERNET ISSUE
 
 ![OPEN ISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/openissue.PNG)
 
-CLOSED ISSUES
+CLOSED ISSUES: THESE ISSUES ARE RESOLVED.
+
+* 
 ![CLOSEDISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/closedissue.PNG)
 
 BURNDOWN CHART FOR ITERATOR1
