@@ -14,7 +14,7 @@ CLOSED ISSUES
 ![CLOSEDISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/closedissue.PNG)
 
 BURNDOWN CHART FOR ITERATOR1
-
+![GRAPH1](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/gra1.PNG)
 
 BURNDOWN CHART FOR ITERATOR2
 
