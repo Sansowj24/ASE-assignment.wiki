@@ -10,3 +10,13 @@ ITERATORS
 OPEN ISSUES
 ![OPEN ISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/openissue.PNG)
 
+CLOSED ISSUES
+![CLOSEDISSUES](https://github.com/Sansowj24/ASE-assignment/blob/master/documentation/closedissue.PNG)
+
+BURNDOWN CHART FOR ITERATOR1
+
+
+BURNDOWN CHART FOR ITERATOR2
+
+
+BURNDOWN CHART FOR ITERATOR3
